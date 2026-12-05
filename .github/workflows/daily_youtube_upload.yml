@@ -2,13 +2,29 @@ name: Daily YouTube Shorts Automation
 
 'on':
   schedule:
-    # Runs 3 times a day at peak YouTube Shorts engagement windows:
-    # 1. Morning Routine Slot: 03:00 UTC (8:30 AM IST)
-    - cron: '0 3 * * *'
-    # 2. Lunch Break Slot:     08:00 UTC (1:30 PM IST)
-    - cron: '0 8 * * *'
-    # 3. Evening Prime Slot:   14:00 UTC (7:30 PM IST)
-    - cron: '0 14 * * *'
+    # 1. Early morning
+    - cron: '0 0 * * *'
+
+    # 2. Morning workout peak
+    - cron: '30 1 * * *'
+
+    # 3. Post-workout
+    - cron: '0 4 * * *'
+
+    # 4. Lunch break
+    - cron: '0 7 * * *'
+
+    # 5. Afternoon
+    - cron: '0 10 * * *'
+
+    # 6. Evening gym peak
+    - cron: '30 12 * * *'
+
+    # 7. Evening prime time
+    - cron: '30 14 * * *'
+
+    # 8. Late night
+    - cron: '30 16 * * *'
   workflow_dispatch:
     inputs:
       topic:
