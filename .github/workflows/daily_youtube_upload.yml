@@ -34,7 +34,7 @@ name: Daily YouTube Shorts Automation
       niche:
         description: 'Content niche'
         required: true
-        default: 'fitness'
+        default: 'crime'
         type: choice
         options:
           - fitness
