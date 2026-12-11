@@ -951,6 +951,13 @@
       "score": 35,
       "formula": "secret",
       "used_at": "2026-12-11T16:49:24.925508"
+    },
+    {
+      "topic": "3 Classified Audio Tapes Left Behind Before Planes Vanished",
+      "niche": "crime",
+      "score": 38,
+      "formula": "number_list",
+      "used_at": "2026-12-11T20:06:45.364406"
     }
   ],
   "used_clip_ids": [],
